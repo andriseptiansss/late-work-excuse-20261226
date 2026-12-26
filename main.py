@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "sorry, the 7:40 bus stopped so the driver could buy coffee, and "
-    "he took orders from the front row. i was in row nine"
+    "sorry, the 7:40 bus stopped for the driver to buy coffee. he took "
+    "orders from the front row. nobody asked row nine"
 )
 
 
